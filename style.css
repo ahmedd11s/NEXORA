@@ -297,3 +297,20 @@ h1 { font-size: clamp(52px, 6.5vw, 82px); line-height: 1.04; letter-spacing: -4p
 .visual-caption {
   z-index: 2;
 }
+
+.case-study-details .feature {
+  border-radius: 3px;
+}
+.case-study-details section {
+  scroll-margin-top: 30px;
+}
+.case-study-details .muted {
+  line-height: 2;
+}
+.case-study-details .features .feature {
+  transition: transform .3s, border-color .3s;
+}
+.case-study-details .features .feature:hover {
+  transform: translateY(-4px);
+  border-color: #54c9ee88;
+}

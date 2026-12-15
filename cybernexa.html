@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CYBERNEXA - A cybersecurity platform by NEXORA.">
+  <title>CYBERNEXA | NEXORA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #080f1d; color: #f4f7ff; font-family: Inter, sans-serif; line-height: 1.7; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1100px, 88%); margin: auto; }
+    header { height: 85px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #ffffff14; }
+    .logo { font-size: 25px; font-weight: 800; letter-spacing: 2px; }
+    .logo span { color: #54c9ee; }
+    .back { color: #a8b7ce; font-size: 13px; }
+    .hero { padding: 105px 0 90px; position: relative; overflow: hidden; }
+    .hero:before { content: ""; position: absolute; width: 420px; height: 420px; background: #087fc733; filter: blur(110px); right: -100px; top: 0; pointer-events: none; }
+    .tag { color: #58d6ef; font-size: 11px; letter-spacing: 3px; font-weight: 700; }
+    h1 { font-size: clamp(48px, 8vw, 88px); line-height: 1.1; margin: 22px 0; letter-spacing: -4px; }
+    h1 span { color: #59c9ed; }
+    .intro { max-width: 650px; color: #a7b5ca; font-size: 16px; }
+    .hero-image { margin-top: 55px; height: 350px; border: 1px solid #294664; overflow: hidden; position: relative; }
+    .hero-image img { width: 100%; height: 100%; object-fit: cover; opacity: .65; }
+    .hero-image:after { content: "CYBERSECURITY • THREAT INTELLIGENCE • PROTECTION"; position: absolute; inset: auto 0 0; padding: 25px; background: linear-gradient(transparent,#080f1d); font-size: 11px; letter-spacing: 2px; color: #d8f4ff; }
+    section { padding: 75px 0; border-top: 1px solid #ffffff14; }
+    .section-label { color: #58d6ef; font-size: 10px; letter-spacing: 3px; margin-bottom: 15px; }
+    h2 { font-size: clamp(30px, 5vw, 45px); margin-bottom: 20px; }
+    .muted { color: #a7b5ca; max-width: 720px; }
+    .features { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; margin-top: 35px; }
+    .feature { padding: 27px; background: #101c30; border: 1px solid #253b57; min-height: 180px; }
+    .feature .number { color: #59c9ed; font-size: 12px; }
+    .feature h3 { margin: 15px 0 8px; font-size: 17px; }
+    .feature p { color: #a7b5ca; font-size: 12px; }
+    .stack { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 25px; }
+    .stack span { padding: 10px 17px; border: 1px solid #294664; background: #101c30; color: #bceeff; font-size: 12px; }
+    .cta { text-align: center; padding: 85px 20px; background: linear-gradient(120deg,#122b48,#101b30); border: 1px solid #294664; margin: 65px auto; }
+    .cta p { color: #a7b5ca; margin: 12px 0 25px; }
+    .button { display: inline-block; background: #54c9ee; color: #07111f; font-weight: 700; padding: 13px 25px; font-size: 13px; }
+    footer { padding: 30px 0; border-top: 1px solid #ffffff14; color: #8291a8; font-size: 11px; display: flex; justify-content: space-between; gap: 15px; }
+    @media(max-width:700px) {
+      .features { grid-template-columns: 1fr; }
+      .hero { padding: 75px 0 60px; }
+      .hero-image { height: 230px; }
+      h1 { letter-spacing: -2px; }
+      footer { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="logo" href="index.html">NEXORA<span>.</span></a>
+      <a class="back" href="index.html#projects">← Back to projects</a>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div class="tag">NEXORA / FEATURED PROJECT</div>
+        <h1>CYBER<span>NEXA.</span></h1>
+        <p class="intro">A cybersecurity platform designed to help explore website security, identify potential weaknesses and understand digital risks through practical scanning tools.</p>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1600&q=85" alt="Cybersecurity technology">
+        </div>
+      </div>
+
+      <section>
+        <div class="section-label">01 / OVERVIEW</div>
+        <h2>Security starts with visibility.</h2>
+        <p class="muted">CYBERNEXA brings together practical website security checks and monitoring concepts in one platform. It is built to make important security information easier to explore and understand.</p>
+      </section>
+
+      <section>
+        <div class="section-label">02 / KEY CAPABILITIES</div>
+        <h2>What it offers.</h2>
+        <div class="features">
+          <article class="feature">
+            <span class="number">01 / SCANNING</span>
+            <h3>SSL Scanner</h3>
+            <p>Checks SSL certificate and connection security information.</p>
+          </article>
+          <article class="feature">
+            <span class="number">02 / WEB SECURITY</span>
+            <h3>Security Headers</h3>
+            <p>Reviews important HTTP security headers and their configuration.</p>
+          </article>
+          <article class="feature">
+            <span class="number">03 / INTELLIGENCE</span>
+            <h3>Threat Analysis</h3>
+            <p>Provides a place to explore security findings and threat information.</p>
+          </article>
+          <article class="feature">
+            <span class="number">04 / MONITORING</span>
+            <h3>Audit Logs</h3>
+            <p>Records relevant platform activities for review and traceability.</p>
+          </article>
+          <article class="feature">
+            <span class="number">05 / ACCESS</span>
+            <h3>Authentication</h3>
+            <p>Uses account authentication and protected access to platform features.</p>
+          </article>
+          <article class="feature">
+            <span class="number">06 / SAFETY</span>
+            <h3>Request Protection</h3>
+            <p>Includes safeguards that block requests targeting private or local network addresses.</p>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-label">03 / TECHNOLOGY</div>
+        <h2>Built with modern tools.</h2>
+        <p class="muted">The project uses a web-based frontend and a Node.js backend, with database storage and security middleware.</p>
+        <div class="stack">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          <span>Node.js</span><span>Express</span><span>MongoDB</span>
+          <span>JWT</span><span>Helmet</span>
+        </div>
+      </section>
+
+
+      <div class="case-study-details">
+
+        <section>
+          <div class="section-label">04 / THE CHALLENGE</div>
+          <h2>Understanding the problem.</h2>
+          <p class="muted">
+            Websites face different security risks. Misconfigured SSL certificates,
+            missing HTTP security headers and unsafe server requests can expose
+            systems to potential attacks. Understanding these weaknesses requires
+            more than simply checking whether a website is online.
+          </p>
+          <div class="feature">
+            <h3>The challenge</h3>
+            <p>
+              Make important website security checks easier to access,
+              organize security findings and provide a clearer view of
+              potential weaknesses through one platform.
+            </p>
+          </div>
+        </section>
+
+        <section>
+          <div class="section-label">05 / THE SOLUTION</div>
+          <h2>One platform. Multiple security checks.</h2>
+          <p class="muted">
+            CYBERNEXA combines website scanning tools, account management,
+            security-related records and threat information in a unified
+            web application. The platform is designed around practical
+            security checks and organized results.
+          </p>
+        </section>
+
+        <section>
+          <div class="section-label">06 / FEATURE DEEP DIVE</div>
+          <h2>How the main tools work.</h2>
+          <div class="features">
+            <article class="feature">
+              <span class="number">01 / SSL ANALYSIS</span>
+              <h3>SSL Scanner</h3>
+              <p>
+                Examines a website's SSL connection and certificate information.
+                This helps identify certificate and connection-related
+                configuration issues that may need attention.
+              </p>
+            </article>
+            <article class="feature">
+              <span class="number">02 / HTTP PROTECTION</span>
+              <h3>Headers Scanner</h3>
+              <p>
+                Reviews HTTP response security headers and highlights
+                important configuration details. These headers help browsers
+                apply additional protection when interacting with websites.
+              </p>
+            </article>
+            <article class="feature">
+              <span class="number">03 / THREAT INTELLIGENCE</span>
+              <h3>Threat Intelligence</h3>
+              <p>
+                Provides a dedicated area for presenting and organizing
+                threat-related information as part of the platform's
+                security monitoring experience.
+              </p>
+            </article>
+            <article class="feature">
+              <span class="number">04 / ACCOUNTABILITY</span>
+              <h3>Audit Logging</h3>
+              <p>
+                Keeps records of relevant platform activities, helping
+                administrators review actions and maintain a clearer
+                activity history.
+              </p>
+            </article>
+            <article class="feature">
+              <span class="number">05 / USER ACCESS</span>
+              <h3>Authentication</h3>
+              <p>
+                Uses account registration and login with password hashing
+                and JWT-based authentication to support protected access
+                to platform features.
+              </p>
+            </article>
+            <article class="feature">
+              <span class="number">06 / REQUEST VALIDATION</span>
+              <h3>SSRF Protection</h3>
+              <p>
+                Applies server-side validation to prevent scanning requests
+                from targeting localhost and private network addresses,
+                reducing the risk of server-side request forgery.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section>
+          <div class="section-label">07 / USER JOURNEY</div>
+          <h2>How a typical scan works.</h2>
+          <div class="features">
+            <article class="feature">
+              <span class="number">STEP 01</span>
+              <h3>Access the platform</h3>
+              <p>The user creates an account or signs in to access the available tools.</p>
+            </article>
+            <article class="feature">
+              <span class="number">STEP 02</span>
+              <h3>Submit a target</h3>
+              <p>The user enters a website address for an available security check.</p>
+            </article>
+            <article class="feature">
+              <span class="number">STEP 03</span>
+              <h3>Validate the request</h3>
+              <p>The server checks the submitted target and blocks restricted local or private addresses.</p>
+            </article>
+            <article class="feature">
+              <span class="number">STEP 04</span>
+              <h3>Run the security check</h3>
+              <p>The selected scanner examines the relevant SSL or HTTP security configuration.</p>
+            </article>
+            <article class="feature">
+              <span class="number">STEP 05</span>
+              <h3>Review findings</h3>
+              <p>The platform presents the available scan information for the user to review.</p>
+            </article>
+            <article class="feature">
+              <span class="number">STEP 06</span>
+              <h3>Maintain records</h3>
+              <p>Relevant platform activities can be recorded through the audit logging functionality.</p>
+            </article>
+          </div>
+        </section>
+
+        <section>
+          <div class="section-label">08 / SYSTEM ARCHITECTURE</div>
+          <h2>Inside the platform.</h2>
+          <p class="muted">
+            CYBERNEXA follows a client-server architecture. The frontend
+            provides the user interface, while the backend handles requests,
+            authentication, validation and security-related operations.
+            MongoDB with Mongoose is used for the application's data layer.
+          </p>
+          <div class="features">
+            <article class="feature">
+              <span class="number">FRONTEND</span>
+              <h3>User Interface</h3>
+              <p>HTML, CSS and JavaScript provide the pages and interactive experience.</p>
+            </article>
+            <article class="feature">
+              <span class="number">BACKEND</span>
+              <h3>Application Server</h3>
+              <p>Node.js and Express handle API requests, application logic and server-side validation.</p>
+            </article>
+            <article class="feature">
+              <span class="number">DATABASE</span>
+              <h3>Data Management</h3>
+              <p>MongoDB and Mongoose provide database storage and structured data models.</p>
+            </article>
+          </div>
+        </section>
+
+        <section>
+          <div class="section-label">09 / SECURITY BY DESIGN</div>
+          <h2>Protection is part of the architecture.</h2>
+          <p class="muted">
+            Security is not limited to the scanning tools. The application
+            also uses protective measures across authentication, incoming
+            requests and server configuration.
+          </p>
+          <div class="stack">
+            <span>JWT Authentication</span>
+            <span>Bcrypt Password Hashing</span>
+            <span>Helmet Security Headers</span>
+            <span>Rate Limiting</span>
+            <span>Input Sanitization</span>
+            <span>SSRF Protection</span>
+            <span>Audit Logs</span>
+          </div>
+        </section>
+
+        <section>
+          <div class="section-label">10 / DEVELOPMENT & VALIDATION</div>
+          <h2>Built, tested and improved.</h2>
+          <p class="muted">
+            Development work included JavaScript syntax checks, automated
+            unit testing and improvements to authentication and request
+            validation. In the recorded test run, 41 JavaScript files
+            passed syntax checks and 13 unit tests passed. Full integration
+            testing was not completed in that environment because the
+            required supporting libraries were unavailable.
+          </p>
+          <div class="feature" style="margin-top:25px;">
+            <h3>Project status</h3>
+            <p>
+              CYBERNEXA is an independent development project. Its
+              implementation and individual checks should not be confused
+              with a fully deployed, independently audited enterprise
+              security product.
+            </p>
+          </div>
+        </section>
+
+      </div>
+\n      <div class="cta">
+        <div class="section-label">HAVE AN IDEA?</div>
+        <h2>Let's build something secure.</h2>
+        <p>Have a cybersecurity or software project in mind?</p>
+        <a class="button" href="index.html#contact">Contact NEXORA ↗</a>
+      </div>
+    </main>
+
+    <footer>
+      <span>© 2026 NEXORA. All rights reserved.</span>
+      <a href="index.html">Back to NEXORA ↗</a>
+    </footer>
+  </div>
+</body>
+</html>
