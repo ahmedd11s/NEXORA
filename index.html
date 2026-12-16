@@ -220,5 +220,19 @@
   </footer>
 
   <script src="script.js"></script>
+
+<!-- NOOR PROJECT LINK -->
+<script>
+document.querySelectorAll('.project-card').forEach(card => {
+  const content = (card.innerText || '').toLowerCase();
+  if (content.includes('noor') || content.includes('نور الطريق')) {
+    card.style.cursor = 'pointer';
+    card.addEventListener('click', event => {
+      if (!event.target.closest('a')) window.location.href = 'noor.html';
+    });
+  }
+});
+</script>
+
 </body>
 </html>

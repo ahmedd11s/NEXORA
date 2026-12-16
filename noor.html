@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Noor Al-Tareeq — an Islamic lifestyle app concept by NEXORA.">
+<title>Noor Al-Tareeq | NEXORA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#091711;--panel:#10251b;--panel2:#142e21;--green:#1d4932;--gold:#d6b66e;--gold2:#f0d99c;--white:#f4f2e9;--muted:#a9b9aa;--line:#294634}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(ellipse at 80% 0%,#1b402b 0%,transparent 38%),linear-gradient(145deg,#091711,#0b1d14 65%,#101d14);color:var(--white);font-family:'DM Sans',sans-serif;line-height:1.8}
+a{color:inherit;text-decoration:none}
+.container{width:min(1120px,90%);margin:auto}
+nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}
+.logo{font-size:21px;font-weight:700;letter-spacing:2px}.logo span{color:var(--gold)}
+.nav-links{display:flex;gap:27px;color:var(--muted);font-size:13px}
+.nav-links a:hover{color:var(--gold)}
+.back{font-size:13px;color:var(--gold)}
+.hero{min-height:650px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:50px;padding:75px 0}
+.eyebrow{color:var(--gold);font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:700}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:600}
+h1{font-size:clamp(48px,7vw,82px);line-height:1.12;margin:20px 0}
+h1 span{color:var(--gold)}
+.hero-copy{color:var(--muted);max-width:590px;font-size:16px}
+.hero-actions{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+.btn{padding:12px 22px;border-radius:5px;font-size:13px;font-weight:700;display:inline-block}
+.btn-gold{background:var(--gold);color:#172016}
+.btn-outline{border:1px solid var(--line);color:var(--white)}
+.visual{min-height:430px;border:1px solid #b99b5b55;border-radius:18px;background:radial-gradient(circle at 50% 40%,#315c3d 0%,#173322 42%,#0d1e15 75%);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 30px 80px #0005}
+.visual:before,.visual:after{content:"";position:absolute;width:300px;height:300px;border:1px solid #d6b66e30;transform:rotate(45deg)}
+.visual:after{width:220px;height:220px}
+.moon{font-size:125px;color:var(--gold2);text-shadow:0 0 55px #e2c77a66;z-index:1}
+.visual-caption{position:absolute;bottom:35px;text-align:center;z-index:2;color:var(--gold2);letter-spacing:3px;font-size:11px}
+.section{padding:95px 0;border-top:1px solid #ffffff0d}
+.section-head{text-align:center;max-width:700px;margin:0 auto 48px}
+.section-head h2{font-size:clamp(34px,5vw,48px);margin:12px 0}
+.section-head p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.feature{padding:30px;background:linear-gradient(145deg,#173324,#102319);border:1px solid var(--line);border-radius:12px;transition:.3s}
+.feature:hover{transform:translateY(-5px);border-color:#b99b5b99;box-shadow:0 18px 40px #0003}
+.feature-icon{font-size:25px;color:var(--gold);margin-bottom:15px}
+.feature h3{font-size:23px;margin-bottom:8px}
+.feature p{color:var(--muted);font-size:14px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.step{padding:24px 18px;border-top:2px solid var(--gold);background:#ffffff08}
+.step small{color:var(--gold);letter-spacing:2px}
+.step h3{font-size:20px;margin:12px 0 7px}
+.step p{font-size:13px;color:var(--muted)}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.info-panel{padding:35px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#173324,#0e2017)}
+.info-panel h3{font-size:26px;margin-bottom:15px}
+.info-panel p,.info-copy p{color:var(--muted);font-size:14px}
+.info-copy h2{font-size:40px;margin:12px 0}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.tag{padding:7px 12px;border:1px solid #b99b5b55;border-radius:30px;color:var(--gold2);font-size:12px}
+.status{margin:70px 0 90px;padding:38px;border:1px solid #b99b5b55;border-radius:14px;background:linear-gradient(110deg,#173324,#102319);display:flex;justify-content:space-between;align-items:center;gap:25px}
+.status h2{font-size:30px;margin:5px 0}
+.status p{color:var(--muted);font-size:13px}
+.status-label{white-space:nowrap;border:1px solid var(--gold);color:var(--gold2);padding:9px 15px;border-radius:30px;font-size:12px}
+footer{border-top:1px solid #ffffff14;padding:28px 0;color:var(--muted);font-size:12px}
+.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:65px 0}.visual{min-height:330px}.nav-links{display:none}.steps{grid-template-columns:repeat(2,1fr)}.info{grid-template-columns:1fr}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.status{align-items:flex-start;flex-direction:column}.hero{min-height:auto}.visual{min-height:280px}h1{font-size:52px}}
+</style>
+</head>
+<body>
+<header class="container">
+<nav>
+<a class="logo" href="index.html">NEXORA<span>.</span></a>
+<div class="nav-links">
+<a href="#vision">Vision</a><a href="#features">Features</a><a href="#experience">Experience</a><a href="#technology">Technology</a>
+</div>
+<a class="back" href="index.html">← Back to NEXORA</a>
+</nav>
+</header>
+
+<main>
+<section class="container hero">
+<div>
+<div class="eyebrow">A NEXORA PROJECT CONCEPT</div>
+<h1>NOOR<br>AL-<span>TAREEQ</span></h1>
+<p class="hero-copy">A calm and elegant Islamic companion concept designed to bring meaningful daily worship closer to everyday life — through Quran, prayer, remembrance, and giving.</p>
+<div class="hero-actions">
+<a class="btn btn-gold" href="#vision">Explore the Concept</a>
+<a class="btn btn-outline" href="#features">Discover Features</a>
+</div>
+</div>
+<div class="visual">
+<div class="moon">☾</div>
+<div class="visual-caption">A LIGHT FOR EVERY DAY</div>
+</div>
+</section>
+
+<section class="section" id="vision">
+<div class="container section-head">
+<div class="eyebrow">01 / THE VISION</div>
+<h2>A simpler path to daily goodness.</h2>
+<p>Noor Al-Tareeq is envisioned as one welcoming space for essential Islamic practices, with a focus on clarity, calm design, and accessible everyday use.</p>
+</div>
+</section>
+
+<section class="section" id="features">
+<div class="container">
+<div class="section-head">
+<div class="eyebrow">02 / CORE FEATURES</div>
+<h2>Designed around what matters.</h2>
+<p>The planned experience brings important daily activities together in one thoughtfully organized app.</p>
+</div>
+<div class="grid">
+<article class="feature"><div class="feature-icon">۞</div><h3>Quran Kareem</h3><p>A planned Quran reading experience with organized surahs, a comfortable reading layout, and convenient access to daily recitation.</p></article>
+<article class="feature"><div class="feature-icon">☼</div><h3>Prayer Times</h3><p>A planned prayer schedule to help users stay aware of the five daily prayers, with location-based settings to be developed.</p></article>
+<article class="feature"><div class="feature-icon">✧</div><h3>Daily Adhkar</h3><p>Morning and evening remembrance, presented in a clean and peaceful reading experience that encourages consistency.</p></article>
+<article class="feature"><div class="feature-icon">♡</div><h3>Sadaqah & Giving</h3><p>A future space to highlight charitable giving and good deeds, with any donation or payment features subject to careful implementation.</p></article>
+</div>
+</div>
+</section>
+
+<section class="section" id="experience">
+<div class="container">
+<div class="section-head">
+<div class="eyebrow">03 / USER EXPERIENCE</div>
+<h2>Calm. Clear. Meaningful.</h2>
+<p>The concept prioritizes a simple journey instead of overwhelming users with too many choices.</p>
+</div>
+<div class="steps">
+<div class="step"><small>01</small><h3>Open</h3><p>A welcoming home screen with quick access to daily essentials.</p></div>
+<div class="step"><small>02</small><h3>Choose</h3><p>Move easily between Quran, prayer, adhkar, and giving.</p></div>
+<div class="step"><small>03</small><h3>Practice</h3><p>Use focused screens designed to make each activity comfortable.</p></div>
+<div class="step"><small>04</small><h3>Continue</h3><p>Build a personal routine through a consistent, uncluttered experience.</p></div>
+</div>
+</div>
+</section>
+
+<section class="section" id="technology">
+<div class="container info">
+<div class="info-copy">
+<div class="eyebrow">04 / DESIGN & DEVELOPMENT</div>
+<h2>Thoughtful by design.</h2>
+<p>The planned visual identity combines deep forest greens, warm gold accents, generous spacing, and readable typography. The initial product direction is Android-first, with offline access considered for core content where technically and legally appropriate.</p>
+<div class="tags"><span class="tag">Android First</span><span class="tag">Offline-minded</span><span class="tag">Arabic Experience</span><span class="tag">Elegant UI</span></div>
+</div>
+<div class="info-panel">
+<h3>Built with care.</h3>
+<p>Technology choices, content sources, prayer-time calculations, Quran text licensing, and any charitable integrations will be evaluated during development. Religious content will require reliable references and careful review before release.</p>
+</div>
+</div>
+</section>
+
+<section class="container status">
+<div><div class="eyebrow">PROJECT STATUS</div><h2>From concept to reality.</h2><p>This page presents the project vision and planned direction. The app is not yet presented as a completed or released product.</p></div>
+<div class="status-label">PROJECT CONCEPT</div>
+</section>
+</main>
+
+<footer>
+<div class="container footer-inner">
+<span>© 2026 NEXORA. All rights reserved.</span>
+<a href="index.html">Back to NEXORA ↑</a>
+</div>
+</footer>
+</body>
+</html>
