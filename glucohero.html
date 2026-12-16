@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="GlucoHero - A diabetes support app concept by NEXORA.">
+<title>GlucoHero | NEXORA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:radial-gradient(ellipse at 80% 5%,#1b4935 0%,transparent 38%),linear-gradient(145deg,#10251f,#0b1915 75%);color:#f2faf5;font-family:Inter,sans-serif;line-height:1.8}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1100px,88%);margin:auto}
+header{height:85px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff16}
+.logo{font-size:25px;font-weight:800;letter-spacing:2px}
+.logo span{color:#79c99a}
+.back{color:#b4cdbd;font-size:13px}
+.hero{padding:100px 0 85px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:430px;height:430px;background:#4aaf7a35;filter:blur(110px);right:-100px;top:0;pointer-events:none}
+.tag,.section-label{color:#91d9ad;font-size:10px;letter-spacing:3px;font-weight:700}
+h1{font-size:clamp(48px,8vw,88px);line-height:1.1;letter-spacing:-4px;margin:22px 0}
+h1 span{color:#91d9ad}
+.intro,.muted{color:#b7cbbd;max-width:740px}
+.intro{font-size:16px}
+.hero-image{height:360px;margin-top:50px;position:relative;overflow:hidden;border:1px solid #426b53;border-radius:16px;box-shadow:0 25px 65px #00000045}
+.hero-image img{width:100%;height:100%;object-fit:cover;opacity:.72;transition:transform .7s ease}.hero-image:hover img{transform:scale(1.035)}
+.hero-image:after{content:"A HEALTHIER JOURNEY, ONE STEP AT A TIME";position:absolute;inset:auto 0 0;padding:25px;background:linear-gradient(transparent,#10251f);font-size:11px;letter-spacing:2px}
+section{padding:75px 0;border-top:1px solid #ffffff16}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.25;margin:14px 0 20px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+.feature{padding:25px;background:linear-gradient(145deg,#1b3d2e,#142c22);border:1px solid #426b53;min-height:175px;border-radius:12px;transition:transform .3s,border-color .3s,box-shadow .3s}.feature:hover{transform:translateY(-6px);border-color:#91d9ad;box-shadow:0 14px 35px #00000035}
+.number{font-size:10px;color:#91d9ad;letter-spacing:1px}
+.feature h3{font-size:16px;margin:13px 0 8px}
+.feature p{font-size:12px;color:#b7cbbd}
+.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:15px;margin-top:30px}
+.step{padding:22px;border-left:2px solid #79c99a;background:#19372b}
+.step h3{font-size:15px;margin-bottom:7px}
+.step p{font-size:12px;color:#b7cbbd}
+.stack{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}
+.stack span{padding:9px 15px;border:1px solid #426b53;background:#19372b;color:#c4efd1;font-size:12px}
+.status{display:inline-block;padding:7px 13px;background:#294b37;color:#b5ebc5;font-size:11px;margin-top:15px}
+.cta{text-align:center;padding:75px 20px;margin:65px auto;background:linear-gradient(120deg,#24513a,#19372b);border:1px solid #426b53}
+.cta p{color:#b7cbbd;margin:12px 0 25px}
+.button{display:inline-block;padding:13px 25px;background:#91d9ad;color:#10251f;font-weight:700;font-size:13px}
+footer{padding:30px 0;border-top:1px solid #ffffff16;display:flex;justify-content:space-between;gap:15px;color:#a5bdac;font-size:11px}
+@media(max-width:700px){.features,.steps{grid-template-columns:1fr}.hero{padding:70px 0}.hero-image{height:230px}h1{letter-spacing:-2px}footer{flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="logo" href="index.html">NEXORA<span>.</span></a>
+<a class="back" href="index.html#projects">← Back to projects</a>
+</header>
+
+<main>
+<div class="hero">
+<div class="tag">NEXORA / MOBILE APPLICATION CONCEPT</div>
+<h1>Gluco<span>Hero.</span></h1>
+<p class="intro">A diabetes support application concept designed to bring children, parents and healthcare professionals into a more connected and engaging follow-up experience.</p>
+<div class="hero-image">
+<img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1600&q=85" alt="Healthcare and medical technology">
+</div>
+</div>
+
+<section>
+<div class="section-label">01 / THE IDEA</div>
+<h2>Making daily care feel less difficult.</h2>
+<p class="muted">Managing diabetes involves daily routines, follow-up and communication. GlucoHero is being designed to make these experiences easier to understand and more engaging, especially for children, while giving parents and healthcare professionals a clearer way to follow progress.</p>
+</section>
+
+<section>
+<div class="section-label">02 / THE CHILD EXPERIENCE</div>
+<h2>A journey powered by play.</h2>
+<p class="muted">Instead of a traditional dashboard, the planned child experience uses a game-inspired journey. Children can move through sequential stages and interact with a friendly mascot named Sekrito.</p>
+<div class="features">
+<article class="feature"><span class="number">01 / MASCOT</span><h3>Meet Sekrito</h3><p>A friendly character designed to make the experience welcoming and encourage children during their journey.</p></article>
+<article class="feature"><span class="number">02 / GAMEPLAY</span><h3>Stages and Levels</h3><p>A planned sequence of levels that gives children a sense of progress as they explore the app.</p></article>
+<article class="feature"><span class="number">03 / PERSONALIZATION</span><h3>Child Profile</h3><p>A dedicated child account with an avatar and an experience designed around younger users.</p></article>
+</div>
+</section>
+
+<section>
+<div class="section-label">03 / PARENT EXPERIENCE</div>
+<h2>More visibility for parents.</h2>
+<p class="muted">The parent area is planned as a follow-up and record-focused interface, separate from the child's game experience. It is intended to help parents stay connected to the child's progress.</p>
+<div class="features">
+<article class="feature"><span class="number">01 / FOLLOW-UP</span><h3>Child Progress</h3><p>A parent view for following the child's journey and reviewing relevant progress information.</p></article>
+<article class="feature"><span class="number">02 / MEDICATION</span><h3>Insulin Schedule</h3><p>A planned schedule and table for organizing insulin follow-up information.</p></article>
+<article class="feature"><span class="number">03 / CONNECTION</span><h3>Linked Accounts</h3><p>A planned connection between the child's account and the parent's account.</p></article>
+</div>
+</section>
+
+<section>
+<div class="section-label">04 / HEALTHCARE PROFESSIONALS</div>
+<h2>Supporting coordinated follow-up.</h2>
+<div class="features">
+<article class="feature"><span class="number">01 / MEDICAL</span><h3>Specialist View</h3><p>A dedicated professional interface intended for reviewing relevant child follow-up information.</p></article>
+<article class="feature"><span class="number">02 / EDUCATION</span><h3>Teacher View</h3><p>A separate area planned to support communication and appropriate follow-up in the educational context.</p></article>
+<article class="feature"><span class="number">03 / COMMUNICATION</span><h3>Messaging</h3><p>A planned communication experience connecting parents, teachers and specialists.</p></article>
+</div>
+</section>
+
+<section>
+<div class="section-label">05 / HOW THE EXPERIENCE IS ORGANIZED</div>
+<h2>Three connected experiences.</h2>
+<div class="steps">
+<div class="step"><h3>01 — Child account</h3><p>The child enters a game-inspired experience with a mascot and progressive stages.</p></div>
+<div class="step"><h3>02 — Parent account</h3><p>The parent has a separate follow-up interface and planned medication schedule.</p></div>
+<div class="step"><h3>03 — Professional account</h3><p>Specialists and teachers have separate interfaces for their relevant roles.</p></div>
+<div class="step"><h3>04 — Connected journey</h3><p>The concept aims to connect the relevant accounts while keeping each experience appropriate to its user.</p></div>
+</div>
+</section>
+
+<section>
+<div class="section-label">06 / DESIGN DIRECTION</div>
+<h2>One application. Different experiences.</h2>
+<p class="muted">The child interface follows a playful, game-inspired direction. Parent and healthcare professional interfaces use a calmer, more structured follow-up and medical-record style. The visual identity is based on gentle green shades, avoiding bright or neon colors.</p>
+</section>
+
+<section>
+<div class="section-label">07 / DEVELOPMENT APPROACH</div>
+<h2>Designed for mobile.</h2>
+<p class="muted">The project is being developed with Flutter, with Android as the initial target. The broader concept includes account roles and connected experiences. Offline access, iOS support and the final behavior of each feature require implementation and testing before they can be described as available.</p>
+<div class="stack"><span>Flutter</span><span>Dart</span><span>Firebase</span><span>Firebase Authentication</span><span>Cloud Firestore</span><span>Android</span></div>
+</section>
+
+<section>
+<div class="section-label">08 / PROJECT STATUS</div>
+<h2>A project in development.</h2>
+<p class="muted">GlucoHero is an ongoing application project. Its planned experience and design direction are presented here as a project overview, not as a claim that every feature is already complete or clinically validated.</p>
+<span class="status">IN DEVELOPMENT</span>
+</section>
+
+<div class="cta">
+<div class="section-label">HAVE AN IDEA?</div>
+<h2>Let's create meaningful technology.</h2>
+<p>Interested in a mobile application or digital product?</p>
+<a class="button" href="index.html#contact">Contact NEXORA ↗</a>
+</div>
+</main>
+
+<footer>
+<span>© 2026 NEXORA. All rights reserved.</span>
+<a href="index.html">Back to NEXORA ↗</a>
+</footer>
+</div>
+</body>
+</html>
